@@ -1,11 +1,11 @@
 <script>
-	import diamond from '$lib/assets/diamond.svg';
-	import caret from '$lib/assets/caret-right.svg';
-	import facebook from '$lib/assets/facebook.svg';
-	import email from '$lib/assets/email.svg';
-	import instagram from '$lib/assets/instagram-logo.svg';
+	import diamond from '#lib/assets/diamond.svg';
+	import caret from '#lib/assets/caret-right.svg';
+	import facebook from '#lib/assets/facebook.svg';
+	import email from '#lib/assets/email.svg';
+	import instagram from '#lib/assets/instagram-logo.svg';
 	import { page } from '$app/state';
-	import todaysPrayerTimes from '$lib/utils/time';
+	import todaysPrayerTimes from '#lib/utils/time.js';
 	import { fly } from 'svelte/transition';
 	let currentPage = $derived(page.url.pathname);
 	let prayerNames = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];

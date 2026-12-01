@@ -1,7 +1,7 @@
 <script>
-	import Cta from '$lib/components/Cta.svelte';
-	import EventCardList from '$lib/components/EventCardList.svelte';
-	import News from '$lib/components/News.svelte';
+	import Cta from '#lib/components/Cta.svelte';
+	import EventCardList from '#lib/components/EventCardList.svelte';
+	import News from '#lib/components/News.svelte';
 </script>
 
 <svelte:head>

@@ -1,5 +1,5 @@
 <script>
-	import clock from '$lib/assets/clock.svg';
+	import clock from '#lib/assets/clock.svg';
 	let info = $props();
 </script>
 

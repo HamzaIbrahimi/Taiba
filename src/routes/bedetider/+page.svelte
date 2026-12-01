@@ -1,7 +1,7 @@
 <script>
-	import { getUnifiedHijriDate } from '$lib/utils/time';
-	import Calendar from '$lib/components/Calendar.svelte';
-	import Cta from '$lib/components/Cta.svelte';
+	import { getUnifiedHijriDate } from '#lib/utils/time.js';
+	import Calendar from '#lib/components/Calendar.svelte';
+	import Cta from '#lib/components/Cta.svelte';
 	let today = new Date();
 	const gregorianDate = new Intl.DateTimeFormat('da-DK', {
 		weekday: 'long',

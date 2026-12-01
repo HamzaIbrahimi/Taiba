@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import times from '$lib/data/times.json';
+import times from '#lib/data/times.json';
 import todaysPrayerTimes, {
 	addOneHour,
 	prayerTimesInAMonth,

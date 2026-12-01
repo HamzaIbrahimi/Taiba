@@ -1,6 +1,6 @@
 <script>
 	import EventCard from './EventCard.svelte';
-	import events from '$lib/data/events.json';
+	import events from '#lib/data/events.json';
 
 	let gradients = {
 		quran: 'var(--card-green-gradient)',

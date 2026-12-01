@@ -1,9 +1,9 @@
 <script>
-	import freetierQr from '$lib/assets/donations-links/Donation.webp';
-	import tier100 from '$lib/assets/donations-links/Kontingent-100.webp';
-	import tier150 from '$lib/assets/donations-links/Kontingent-150.webp';
-	import tier200 from '$lib/assets/donations-links/Kontingent-200.webp';
-	import diamond from '$lib/assets/diamond.svg';
+	import freetierQr from '#lib/assets/donations-links/Donation.webp';
+	import tier100 from '#lib/assets/donations-links/Kontingent-100.webp';
+	import tier150 from '#lib/assets/donations-links/Kontingent-150.webp';
+	import tier200 from '#lib/assets/donations-links/Kontingent-200.webp';
+	import diamond from '#lib/assets/diamond.svg';
 
 	let cards = [
 		{

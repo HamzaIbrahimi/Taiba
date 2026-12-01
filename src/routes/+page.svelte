@@ -1,11 +1,11 @@
 <script>
-	import Hero from '$lib/components/Hero.svelte';
-	import diamond from '$lib/assets/diamond.svg';
-	import hadith from '$lib/data/hadith.json';
-	import khutbaImg from '$lib/assets/masjid-photos/khutba.webp';
-	import salah from '$lib/assets/masjid-photos/salah.webp';
-	import event3 from '$lib/assets/masjid-photos/event-3.webp';
-	import Cta from '$lib/components/Cta.svelte';
+	import Hero from '#lib/components/Hero.svelte';
+	import diamond from '#lib/assets/diamond.svg';
+	import hadith from '#lib/data/hadith.json';
+	import khutbaImg from '#lib/assets/masjid-photos/khutba.webp';
+	import salah from '#lib/assets/masjid-photos/salah.webp';
+	import event3 from '#lib/assets/masjid-photos/event-3.webp';
+	import Cta from '#lib/components/Cta.svelte';
 	let jummahTime = new Date().getTimezoneOffset() === -120 ? '13:45' : '12:45';
 </script>
 

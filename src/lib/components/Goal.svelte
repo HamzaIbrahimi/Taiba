@@ -1,6 +1,6 @@
 <script>
 	import { browser } from '$app/environment';
-	import getGoal from '$lib/utils/goal';
+	import getGoal from '#lib/utils/goal.js';
 	import Spinner from './Spinner.svelte';
 	let promise = $state();
 	if (browser) {

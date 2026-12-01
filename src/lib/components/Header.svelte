@@ -1,7 +1,7 @@
 <script>
 	import Sidebar from './Sidebar.svelte';
-	import burger from '$lib/assets/hamburger-menu.svg';
-	import close from '$lib/assets/close.svg';
+	import burger from '#lib/assets/hamburger-menu.svg';
+	import close from '#lib/assets/close.svg';
 	import { page } from '$app/state';
 	let currentPage = $derived(page.url.pathname);
 	let windowWidth = $state(0);

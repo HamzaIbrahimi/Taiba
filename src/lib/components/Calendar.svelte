@@ -1,7 +1,7 @@
 <script>
-	import { prayerTimesInAMonth, months, addOneHour } from '$lib/utils/time';
+	import { prayerTimesInAMonth, months, addOneHour } from '#lib/utils/time.js';
 	import { fade } from 'svelte/transition';
-	import art from '$lib/assets/islamic-art2.webp';
+	import art from '#lib/assets/islamic-art2.webp';
 	let tableHeaders = ['dato', 'fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];
 	let [monthsLong, monthsShort] = [Object.keys(months), Object.values(months)];
 	let today = new Date();

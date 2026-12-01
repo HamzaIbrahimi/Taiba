@@ -1,11 +1,11 @@
 <script>
-	import Cta from '$lib/components/Cta.svelte';
-	import masjid from '$lib/assets/masjid-photos/masjid-photo1.webp';
-	import facebook from '$lib/assets/facebook.svg';
-	import email from '$lib/assets/email.svg';
-	import instagram from '$lib/assets/instagram-logo.svg';
-	import pin from '$lib/assets/heroicons_map_pin.svg';
-	import pin_yellow from '$lib/assets/heroicons_map_pin_yellow.svg';
+	import Cta from '#lib/components/Cta.svelte';
+	import masjid from '#lib/assets/masjid-photos/masjid-photo1.webp';
+	import facebook from '#lib/assets/facebook.svg';
+	import email from '#lib/assets/email.svg';
+	import instagram from '#lib/assets/instagram-logo.svg';
+	import pin from '#lib/assets/heroicons_map_pin.svg';
+	import pin_yellow from '#lib/assets/heroicons_map_pin_yellow.svg';
 
 	let jummahTime = new Date().getTimezoneOffset() === -120 ? '13:45' : '12:45';
 </script>
@@ -169,7 +169,7 @@
 
 	.masjid-photo-container {
 		background: no-repeat center
-			url('$lib/assets/masjid-photos/masjid-photo1.webp');
+			url('../../lib/assets/masjid-photos/masjid-photo1.webp');
 		background-size: cover;
 		min-width: 300px;
 		min-height: 400px;

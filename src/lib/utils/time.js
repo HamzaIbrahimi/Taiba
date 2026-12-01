@@ -4,7 +4,7 @@ We create a helper functions that will ease this process
 The csv files gives us the time in hours:minutes hence we can increment the hour by one
 if we are in DST
 */
-import times from '$lib/data/times.json';
+import times from '#lib/data/times.json';
 
 export const pad = n => (n < 10 ? '0' + n : n);
 

@@ -1,9 +1,9 @@
 <script>
-	import diamond from '$lib/assets/diamond.svg';
-	import logo from '$lib/assets/favicon.svg';
-	import gather from '$lib/assets/masjid-photos/event-3.webp';
-	import Goal from '$lib/components/Goal.svelte';
-	import Subscription from '$lib/components/Subscription.svelte';
+	import diamond from '#lib/assets/diamond.svg';
+	import logo from '#lib/assets/favicon.svg';
+	import gather from '#lib/assets/masjid-photos/event-3.webp';
+	import Goal from '#lib/components/Goal.svelte';
+	import Subscription from '#lib/components/Subscription.svelte';
 </script>
 
 <svelte:head>

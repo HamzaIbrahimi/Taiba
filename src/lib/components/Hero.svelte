@@ -1,6 +1,6 @@
 <script>
-	import todaysPrayerTimes from '$lib/utils/time';
-	import divider from '$lib/assets/hero-divider.svg';
+	import todaysPrayerTimes from '#lib/utils/time.js';
+	import divider from '#lib/assets/hero-divider.svg';
 	let prayerNames = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];
 	let prayerTimes = todaysPrayerTimes();
 	let jummahTime = new Date().getTimezoneOffset() === -120 ? '13:45' : '12:45';
